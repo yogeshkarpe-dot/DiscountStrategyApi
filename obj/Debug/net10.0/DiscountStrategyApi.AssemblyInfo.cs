@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DiscountStrategyApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+08fd7a6f2e310a21199993fb029205ef386f8796")]
 [assembly: System.Reflection.AssemblyProductAttribute("DiscountStrategyApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DiscountStrategyApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

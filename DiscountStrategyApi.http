@@ -1,6 +1,14 @@
 @DiscountStrategyApi_HostAddress = http://localhost:5042
 
-GET {{DiscountStrategyApi_HostAddress}}/weatherforecast/
+GET {{DiscountStrategyApi_HostAddress}}/strategies/
 Accept: application/json
 
 ###
+POST {{DiscountStrategyApi_HostAddress}}/calculate-price/
+Accept: application/json
+Content-Type: application/json
+
+{
+  "customerType": "gold",
+  "amount": 1200
+}

@@ -1,3 +1,3 @@
 ﻿namespace DiscountStrategyApi;
 
-public abstract record CalculatePriceRequest(string CustomerType, decimal Amount);
+public record CalculatePriceRequest(string CustomerType, decimal Amount);
